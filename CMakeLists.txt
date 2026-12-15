@@ -33,6 +33,7 @@ add_executable(thai_alpr
     src/plate_detector.cpp
     src/plate_tracker.cpp
     src/plate_ocr.cpp
+    src/reporter.cpp
 )
 
 target_include_directories(thai_alpr PRIVATE
