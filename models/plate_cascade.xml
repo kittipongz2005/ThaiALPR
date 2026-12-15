@@ -1,0 +1,1093 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<cascade>
+  <stageType>BOOST</stageType>
+  <featureType>HAAR</featureType>
+  <height>10</height>
+  <width>20</width>
+  <stageParams>
+    <boostType>GAB</boostType>
+    <minHitRate>9.9989998340606689e-001</minHitRate>
+    <maxFalseAlarm>5.0000000000000000e-001</maxFalseAlarm>
+    <weightTrimRate>9.4999999999999996e-001</weightTrimRate>
+    <maxDepth>1</maxDepth>
+    <maxWeakCount>100</maxWeakCount></stageParams>
+  <featureParams>
+    <maxCatCount>0</maxCatCount>
+    <featSize>1</featSize>
+    <mode>BASIC</mode></featureParams>
+  <stageNum>13</stageNum>
+  <stages>
+    <!-- stage 0 -->
+    <_>
+      <maxWeakCount>3</maxWeakCount>
+      <stageThreshold>-9.8646593093872070e-001</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 34 1.5832404792308807e-001</internalNodes>
+          <leafValues>
+            -8.2490563392639160e-001 7.6516127586364746e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 49 1.5608125366270542e-002</internalNodes>
+          <leafValues>
+            -6.7488420009613037e-001 7.7584481239318848e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 33 9.2190615832805634e-002</internalNodes>
+          <leafValues>
+            -9.3740504980087280e-001 5.2349454164505005e-001</leafValues></_></weakClassifiers></_>
+    <!-- stage 1 -->
+    <_>
+      <maxWeakCount>3</maxWeakCount>
+      <stageThreshold>-6.9202280044555664e-001</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 48 -7.0060238242149353e-002</internalNodes>
+          <leafValues>
+            5.9210526943206787e-001 -8.7542086839675903e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 80 -2.7930218726396561e-002</internalNodes>
+          <leafValues>
+            8.0318677425384521e-001 -5.5126392841339111e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 4 1.8440788611769676e-002</internalNodes>
+          <leafValues>
+            -6.1978870630264282e-001 7.3787432909011841e-001</leafValues></_></weakClassifiers></_>
+    <!-- stage 2 -->
+    <_>
+      <maxWeakCount>6</maxWeakCount>
+      <stageThreshold>-1.5443403720855713e+000</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 13 1.5262481570243835e-001</internalNodes>
+          <leafValues>
+            -7.7185678482055664e-001 4.7497218847274780e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 5 3.6682546138763428e-002</internalNodes>
+          <leafValues>
+            -8.4197270870208740e-001 3.4023827314376831e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 10 -3.0453287065029144e-002</internalNodes>
+          <leafValues>
+            7.3507899045944214e-001 -4.7511279582977295e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 39 5.0832651555538177e-002</internalNodes>
+          <leafValues>
+            -3.8471794128417969e-001 6.8865388631820679e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 24 -5.7986481115221977e-003</internalNodes>
+          <leafValues>
+            4.7088986635208130e-001 -6.9562077522277832e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 47 6.0662392526865005e-002</internalNodes>
+          <leafValues>
+            -6.3321667909622192e-001 4.4272962212562561e-001</leafValues></_></weakClassifiers></_>
+    <!-- stage 3 -->
+    <_>
+      <maxWeakCount>6</maxWeakCount>
+      <stageThreshold>-1.4334803819656372e+000</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 59 4.1720945388078690e-002</internalNodes>
+          <leafValues>
+            -5.5982643365859985e-001 8.2751542329788208e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 68 4.5859105885028839e-002</internalNodes>
+          <leafValues>
+            -3.5818207263946533e-001 8.5333859920501709e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 6 3.6457553505897522e-002</internalNodes>
+          <leafValues>
+            -3.4960350394248962e-001 8.4537178277969360e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 79 -7.3329228907823563e-003</internalNodes>
+          <leafValues>
+            6.8092620372772217e-001 -3.9725241065025330e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 19 2.8203684091567993e-001</internalNodes>
+          <leafValues>
+            -4.5016795396804810e-001 6.0677057504653931e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 67 -1.6795052215456963e-002</internalNodes>
+          <leafValues>
+            8.4314996004104614e-001 -3.7538653612136841e-001</leafValues></_></weakClassifiers></_>
+    <!-- stage 4 -->
+    <_>
+      <maxWeakCount>5</maxWeakCount>
+      <stageThreshold>-6.4414650201797485e-001</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 4 5.8013983070850372e-002</internalNodes>
+          <leafValues>
+            -5.3913044929504395e-001 7.5102043151855469e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 76 2.4674011394381523e-002</internalNodes>
+          <leafValues>
+            -4.5776280760765076e-001 6.0645133256912231e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 54 -2.1101124584674835e-002</internalNodes>
+          <leafValues>
+            4.6765494346618652e-001 -6.3200592994689941e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 2 4.9452811479568481e-002</internalNodes>
+          <leafValues>
+            -3.9867112040519714e-001 7.9508781433105469e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 65 -6.3018687069416046e-003</internalNodes>
+          <leafValues>
+            -9.9760806560516357e-001 3.1920966506004333e-001</leafValues></_></weakClassifiers></_>
+    <!-- stage 5 -->
+    <_>
+      <maxWeakCount>5</maxWeakCount>
+      <stageThreshold>-1.0095999240875244e+000</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 60 -7.5060144066810608e-002</internalNodes>
+          <leafValues>
+            6.8921387195587158e-001 -5.6471347808837891e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 40 3.4668453037738800e-002</internalNodes>
+          <leafValues>
+            -4.7556039690971375e-001 6.7413818836212158e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 30 -2.6899646036326885e-003</internalNodes>
+          <leafValues>
+            3.3401101827621460e-001 -7.3345810174942017e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 8 4.6676024794578552e-003</internalNodes>
+          <leafValues>
+            -7.7244716882705688e-001 3.1334546208381653e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 57 1.3395763002336025e-002</internalNodes>
+          <leafValues>
+            -4.6330830454826355e-001 4.6911007165908813e-001</leafValues></_></weakClassifiers></_>
+    <!-- stage 6 -->
+    <_>
+      <maxWeakCount>5</maxWeakCount>
+      <stageThreshold>-1.5484950542449951e+000</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 72 -5.7444609701633453e-002</internalNodes>
+          <leafValues>
+            6.8871593475341797e-001 -5.3846156597137451e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 52 1.0111147165298462e-001</internalNodes>
+          <leafValues>
+            -6.2230181694030762e-001 3.7346124649047852e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 15 1.0911187529563904e-001</internalNodes>
+          <leafValues>
+            -4.2912536859512329e-001 6.0307145118713379e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 3 2.7028862386941910e-002</internalNodes>
+          <leafValues>
+            -3.6610534787178040e-001 5.9095358848571777e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 41 -5.7760165072977543e-003</internalNodes>
+          <leafValues>
+            3.0178189277648926e-001 -6.2469780445098877e-001</leafValues></_></weakClassifiers></_>
+    <!-- stage 7 -->
+    <_>
+      <maxWeakCount>7</maxWeakCount>
+      <stageThreshold>-1.3836292028427124e+000</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 17 -1.8365666270256042e-002</internalNodes>
+          <leafValues>
+            6.4166665077209473e-001 -4.9876543879508972e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 26 -2.7434146031737328e-002</internalNodes>
+          <leafValues>
+            4.7634056210517883e-001 -4.8791372776031494e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 43 3.9231996983289719e-002</internalNodes>
+          <leafValues>
+            -7.8741735219955444e-001 3.0484655499458313e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 14 6.8417906761169434e-002</internalNodes>
+          <leafValues>
+            1.8661019206047058e-001 -9.1755354404449463e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 40 6.6875755786895752e-002</internalNodes>
+          <leafValues>
+            -3.2288968563079834e-001 6.9224780797958374e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 71 2.5183912366628647e-002</internalNodes>
+          <leafValues>
+            -2.4934759736061096e-001 7.2856318950653076e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 23 2.3467946052551270e-001</internalNodes>
+          <leafValues>
+            -3.1616950035095215e-001 5.3014773130416870e-001</leafValues></_></weakClassifiers></_>
+    <!-- stage 8 -->
+    <_>
+      <maxWeakCount>9</maxWeakCount>
+      <stageThreshold>-1.0466940402984619e+000</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 16 -4.7527685761451721e-002</internalNodes>
+          <leafValues>
+            4.9146756529808044e-001 -5.2047556638717651e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 32 6.1828158795833588e-002</internalNodes>
+          <leafValues>
+            -3.0107727646827698e-001 7.2251117229461670e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 46 -1.3969376683235168e-002</internalNodes>
+          <leafValues>
+            5.4382807016372681e-001 -3.3996185660362244e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 29 1.1454244144260883e-002</internalNodes>
+          <leafValues>
+            -2.2093565762042999e-001 6.3294428586959839e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 67 -2.3410480469465256e-002</internalNodes>
+          <leafValues>
+            6.5693348646163940e-001 -2.6810607314109802e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 31 1.8373852595686913e-002</internalNodes>
+          <leafValues>
+            -1.7791871726512909e-001 7.9200702905654907e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 9 -6.7719429731369019e-002</internalNodes>
+          <leafValues>
+            8.4749096632003784e-001 -1.7200490832328796e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 18 3.3164437860250473e-002</internalNodes>
+          <leafValues>
+            -4.2069759964942932e-001 4.2319780588150024e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 1 1.9037470221519470e-002</internalNodes>
+          <leafValues>
+            -3.2329168915748596e-001 5.5176228284835815e-001</leafValues></_></weakClassifiers></_>
+    <!-- stage 9 -->
+    <_>
+      <maxWeakCount>8</maxWeakCount>
+      <stageThreshold>-9.2907619476318359e-001</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 6 4.8537701368331909e-002</internalNodes>
+          <leafValues>
+            -5.0385606288909912e-001 5.2205884456634521e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 80 -3.5618461668491364e-002</internalNodes>
+          <leafValues>
+            6.2004303932189941e-001 -3.5724750161170959e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 62 1.5557760000228882e-001</internalNodes>
+          <leafValues>
+            -4.3829911947250366e-001 4.6501493453979492e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 78 9.9100042134523392e-003</internalNodes>
+          <leafValues>
+            -2.6487872004508972e-001 6.2246835231781006e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 74 -3.4347176551818848e-002</internalNodes>
+          <leafValues>
+            7.6597893238067627e-001 -2.2139559686183929e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 20 -7.8687164932489395e-003</internalNodes>
+          <leafValues>
+            5.6758463382720947e-001 -3.0273947119712830e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 45 1.4689331874251366e-003</internalNodes>
+          <leafValues>
+            -9.7475832700729370e-001 1.7604617774486542e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 37 8.8083133101463318e-002</internalNodes>
+          <leafValues>
+            2.5127169489860535e-001 -6.6545456647872925e-001</leafValues></_></weakClassifiers></_>
+    <!-- stage 10 -->
+    <_>
+      <maxWeakCount>10</maxWeakCount>
+      <stageThreshold>-1.3505953550338745e+000</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 63 2.3844264447689056e-002</internalNodes>
+          <leafValues>
+            -5.1598173379898071e-001 5.1322752237319946e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 61 -4.8001157119870186e-003</internalNodes>
+          <leafValues>
+            -7.3613941669464111e-001 1.8805323541164398e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 28 7.3471352458000183e-002</internalNodes>
+          <leafValues>
+            -2.9131254553794861e-001 5.7541984319686890e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 50 3.0056796967983246e-002</internalNodes>
+          <leafValues>
+            -3.0845674872398376e-001 4.8173812031745911e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 35 -4.0720928460359573e-002</internalNodes>
+          <leafValues>
+            3.8231158256530762e-001 -4.2973977327346802e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 42 -2.9877621680498123e-002</internalNodes>
+          <leafValues>
+            -8.6584317684173584e-001 2.0403128862380981e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 44 -7.7390354126691818e-003</internalNodes>
+          <leafValues>
+            -7.2445482015609741e-001 1.5157802402973175e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 11 -4.0017915889620781e-003</internalNodes>
+          <leafValues>
+            -9.2913424968719482e-001 1.5128850936889648e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 73 -3.0597764998674393e-002</internalNodes>
+          <leafValues>
+            6.2420451641082764e-001 -2.5265562534332275e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 69 -4.0959153324365616e-002</internalNodes>
+          <leafValues>
+            8.1143498420715332e-001 -1.8341845273971558e-001</leafValues></_></weakClassifiers></_>
+    <!-- stage 11 -->
+    <_>
+      <maxWeakCount>11</maxWeakCount>
+      <stageThreshold>-1.0898969173431396e+000</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 55 5.6965865194797516e-002</internalNodes>
+          <leafValues>
+            -4.8930481076240540e-001 3.8410595059394836e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 64 3.4482374321669340e-003</internalNodes>
+          <leafValues>
+            -6.8570113182067871e-001 2.1491071581840515e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 75 8.6606293916702271e-003</internalNodes>
+          <leafValues>
+            -2.8383815288543701e-001 6.1500477790832520e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 0 4.2375780642032623e-002</internalNodes>
+          <leafValues>
+            -3.4901398420333862e-001 4.0800586342811584e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 36 4.4616848230361938e-002</internalNodes>
+          <leafValues>
+            -2.7434122562408447e-001 4.9261629581451416e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 51 6.9292627274990082e-002</internalNodes>
+          <leafValues>
+            -5.4804491996765137e-001 2.5013762712478638e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 77 4.4336825609207153e-002</internalNodes>
+          <leafValues>
+            -2.3384276032447815e-001 7.0241737365722656e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 27 -3.8609247654676437e-002</internalNodes>
+          <leafValues>
+            5.2671253681182861e-001 -2.9472458362579346e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 22 9.8000504076480865e-002</internalNodes>
+          <leafValues>
+            -2.4260750412940979e-001 7.3697173595428467e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 56 2.6551239192485809e-002</internalNodes>
+          <leafValues>
+            1.7997875809669495e-001 -9.7708076238632202e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 70 -1.9505698233842850e-002</internalNodes>
+          <leafValues>
+            6.3730102777481079e-001 -2.1387113630771637e-001</leafValues></_></weakClassifiers></_>
+    <!-- stage 12 -->
+    <_>
+      <maxWeakCount>9</maxWeakCount>
+      <stageThreshold>-1.2687981128692627e+000</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 21 2.5661432743072510e-001</internalNodes>
+          <leafValues>
+            -6.0172414779663086e-001 2.1063829958438873e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 25 2.4173490703105927e-002</internalNodes>
+          <leafValues>
+            1.1236710101366043e-001 -8.4349161386489868e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 66 -2.4103920906782150e-002</internalNodes>
+          <leafValues>
+            6.8845713138580322e-001 -1.8074147403240204e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 12 7.2111606597900391e-002</internalNodes>
+          <leafValues>
+            1.5015603601932526e-001 -8.9895063638687134e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 7 3.1345840543508530e-002</internalNodes>
+          <leafValues>
+            1.5641148388385773e-001 -7.6333481073379517e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 58 8.5524931550025940e-002</internalNodes>
+          <leafValues>
+            -5.2638161182403564e-001 2.4671001732349396e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 79 -7.3287095874547958e-003</internalNodes>
+          <leafValues>
+            3.8683184981346130e-001 -3.7786996364593506e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 38 6.1982601881027222e-002</internalNodes>
+          <leafValues>
+            -3.2879418134689331e-001 4.5046460628509521e-001</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 53 1.6973711550235748e-002</internalNodes>
+          <leafValues>
+            -2.9026857018470764e-001 5.6262147426605225e-001</leafValues></_></weakClassifiers></_></stages>
+  <features>
+    <_>
+      <rects>
+        <_>
+          0 0 3 9 -1.</_>
+        <_>
+          1 0 1 9 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          0 0 4 2 -1.</_>
+        <_>
+          0 1 4 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          0 0 8 2 -1.</_>
+        <_>
+          0 1 8 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          0 1 3 3 -1.</_>
+        <_>
+          1 1 1 3 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          0 1 3 6 -1.</_>
+        <_>
+          1 1 1 6 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          0 1 18 3 -1.</_>
+        <_>
+          6 1 6 3 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          0 2 2 6 -1.</_>
+        <_>
+          1 2 1 6 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          0 2 2 6 -1.</_>
+        <_>
+          0 4 2 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          0 2 12 2 -1.</_>
+        <_>
+          6 2 6 2 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          0 7 6 3 -1.</_>
+        <_>
+          0 8 6 1 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          0 8 5 2 -1.</_>
+        <_>
+          0 9 5 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          1 1 15 2 -1.</_>
+        <_>
+          6 1 5 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          1 1 14 6 -1.</_>
+        <_>
+          1 1 7 3 2.</_>
+        <_>
+          8 4 7 3 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          1 3 19 4 -1.</_>
+        <_>
+          1 5 19 2 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          1 4 14 6 -1.</_>
+        <_>
+          8 4 7 6 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          1 4 16 4 -1.</_>
+        <_>
+          1 6 16 2 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          1 8 6 2 -1.</_>
+        <_>
+          1 9 6 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          2 2 2 4 -1.</_>
+        <_>
+          3 2 1 4 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          2 2 2 6 -1.</_>
+        <_>
+          2 5 2 3 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          2 3 17 6 -1.</_>
+        <_>
+          2 5 17 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          2 4 3 1 -1.</_>
+        <_>
+          3 4 1 1 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          3 1 14 8 -1.</_>
+        <_>
+          3 5 14 4 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          3 3 9 3 -1.</_>
+        <_>
+          6 3 3 3 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          3 3 11 6 -1.</_>
+        <_>
+          3 5 11 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          3 6 15 2 -1.</_>
+        <_>
+          8 6 5 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          3 8 9 2 -1.</_>
+        <_>
+          6 8 3 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          3 8 8 2 -1.</_>
+        <_>
+          3 9 8 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          4 0 6 8 -1.</_>
+        <_>
+          6 0 2 8 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          4 2 8 3 -1.</_>
+        <_>
+          8 2 4 3 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          4 3 3 2 -1.</_>
+        <_>
+          5 3 1 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          4 6 15 2 -1.</_>
+        <_>
+          9 6 5 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          5 2 2 3 -1.</_>
+        <_>
+          6 2 1 3 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          5 2 6 3 -1.</_>
+        <_>
+          8 2 3 3 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          5 2 14 6 -1.</_>
+        <_>
+          5 5 14 3 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          5 3 11 6 -1.</_>
+        <_>
+          5 5 11 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          5 6 9 2 -1.</_>
+        <_>
+          5 7 9 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          6 0 6 2 -1.</_>
+        <_>
+          6 1 6 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          6 0 7 10 -1.</_>
+        <_>
+          6 5 7 5 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          6 0 8 3 -1.</_>
+        <_>
+          6 1 8 1 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          6 1 6 4 -1.</_>
+        <_>
+          8 1 2 4 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          6 2 6 3 -1.</_>
+        <_>
+          8 2 2 3 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          6 3 7 3 -1.</_>
+        <_>
+          6 4 7 1 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          7 0 6 10 -1.</_>
+        <_>
+          7 5 6 5 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          7 1 12 8 -1.</_>
+        <_>
+          7 1 6 4 2.</_>
+        <_>
+          13 5 6 4 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          7 2 4 3 -1.</_>
+        <_>
+          7 3 4 1 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          7 2 7 6 -1.</_>
+        <_>
+          7 5 7 3 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          7 4 2 4 -1.</_>
+        <_>
+          7 6 2 2 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          7 4 6 6 -1.</_>
+        <_>
+          7 6 6 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          7 4 6 6 -1.</_>
+        <_>
+          7 7 6 3 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          8 0 3 2 -1.</_>
+        <_>
+          8 1 3 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          8 0 4 2 -1.</_>
+        <_>
+          8 1 4 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          8 1 3 9 -1.</_>
+        <_>
+          8 4 3 3 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          8 1 4 9 -1.</_>
+        <_>
+          8 4 4 3 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          8 2 3 3 -1.</_>
+        <_>
+          9 2 1 3 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          8 6 4 2 -1.</_>
+        <_>
+          8 7 4 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          8 7 6 3 -1.</_>
+        <_>
+          8 8 6 1 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          8 8 9 2 -1.</_>
+        <_>
+          11 8 3 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          9 0 2 2 -1.</_>
+        <_>
+          9 1 2 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          9 1 3 9 -1.</_>
+        <_>
+          9 4 3 3 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          9 7 5 3 -1.</_>
+        <_>
+          9 8 5 1 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          9 8 11 2 -1.</_>
+        <_>
+          9 9 11 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          10 0 4 1 -1.</_>
+        <_>
+          12 0 2 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          10 3 8 6 -1.</_>
+        <_>
+          10 5 8 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          10 7 2 3 -1.</_>
+        <_>
+          10 8 2 1 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          10 7 8 1 -1.</_>
+        <_>
+          14 7 4 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          11 0 5 10 -1.</_>
+        <_>
+          11 5 5 5 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          11 2 3 2 -1.</_>
+        <_>
+          12 2 1 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          11 2 3 3 -1.</_>
+        <_>
+          12 2 1 3 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          12 0 8 2 -1.</_>
+        <_>
+          12 1 8 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          12 1 3 5 -1.</_>
+        <_>
+          13 1 1 5 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          12 2 3 2 -1.</_>
+        <_>
+          13 2 1 2 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          12 2 3 4 -1.</_>
+        <_>
+          13 2 1 4 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          12 8 7 2 -1.</_>
+        <_>
+          12 9 7 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          13 1 3 6 -1.</_>
+        <_>
+          14 1 1 6 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          14 1 3 6 -1.</_>
+        <_>
+          15 1 1 6 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          15 3 3 1 -1.</_>
+        <_>
+          16 3 1 1 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          17 1 3 6 -1.</_>
+        <_>
+          18 1 1 6 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          17 4 3 5 -1.</_>
+        <_>
+          18 4 1 5 3.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          18 0 1 2 -1.</_>
+        <_>
+          18 1 1 1 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          18 2 2 2 -1.</_>
+        <_>
+          19 2 1 2 2.</_></rects>
+      <tilted>0</tilted></_>
+    <_>
+      <rects>
+        <_>
+          18 2 2 6 -1.</_>
+        <_>
+          19 2 1 6 2.</_></rects>
+      <tilted>0</tilted></_></features></cascade>
+</opencv_storage>

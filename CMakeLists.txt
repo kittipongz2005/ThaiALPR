@@ -30,6 +30,7 @@ find_library(LEPTONICA_LIBRARY
 
 add_executable(thai_alpr
     src/main.cpp
+    src/plate_detector.cpp
 )
 
 target_include_directories(thai_alpr PRIVATE
