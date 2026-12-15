@@ -15,7 +15,7 @@ struct DetectorConfig {
     double minAspectRatio = 1.3;
     double maxAspectRatio = 3.8;
     double nmsIouThreshold = 0.4;
-    int cropPaddingPx = 4;
+    int cropPaddingPx = 10;
     bool equalizeContrast = true;
 };
 
@@ -36,7 +36,7 @@ public:
     // Safely crops a plate region with optional pixel padding clamped to image bounds.
     static cv::Mat cropPlate(const cv::Mat& frame,
                              const cv::Rect& bbox,
-                             int paddingPx = 4);
+                             int paddingPx = 10);
 
 private:
     cv::CascadeClassifier cascade_;

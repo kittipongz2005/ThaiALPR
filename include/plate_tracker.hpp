@@ -18,7 +18,7 @@ struct TrackerConfig {
     int minHitsToConfirm = 2;
     int velocityLookback = 5;
     int maxTrajectoryPoints = 25;
-    int cropPaddingPx = 4;
+    int cropPaddingPx = 10;
 };
 
 struct TrackedPlate {
