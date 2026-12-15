@@ -1,0 +1,48 @@
+# Build outputs
+build/
+out/
+bin/
+lib/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+*.ipch
+*.tlog
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Large media, external SDKs, and runtime outputs
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.traineddata
+output/
+reports/
+dataset/
+tessdata/
+external/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
