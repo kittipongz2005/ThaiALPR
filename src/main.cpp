@@ -44,6 +44,10 @@ struct CliOptions {
     bool noOcr = false;
     alpr::DetectorConfig detCfg;
     alpr::TrackerConfig trkCfg;
+    CliOptions() {
+        detCfg.minNeighbors = 6;
+        trkCfg.minHitsToConfirm = 3;
+    }
 };
 
 void printUsage() {
@@ -65,14 +69,14 @@ void printUsage() {
         << "  --no-gui              Disable OpenCV display windows\n"
         << "  --no-ocr              Run detection/tracking only\n"
         << "  --scale <F>           Cascade scaleFactor (default: 1.1)\n"
-        << "  --neighbors <N>       Cascade minNeighbors (default: 4)\n"
+        << "  --neighbors <N>       Cascade minNeighbors (default: 6)\n"
         << "  --min-w <N> --min-h <N> --max-w <N> --max-h <N>\n"
         << "  --resize-w <N>        Downscale frames wider than N (default: 1280, 0=off)\n\n"
         << "Video options:\n"
         << "  --max-frames <N>      Stop after N frames (0=all)\n"
         << "  --frame-step <N>      Process every Nth frame (default: 1)\n"
         << "  --ocr-every <N>       Run OCR on each active track every N hits (default: 5)\n"
-        << "  --min-hits <N>        Minimum hits to confirm a track (default: 2)\n";
+        << "  --min-hits <N>        Minimum hits to confirm a track (default: 3)\n";
 }
 
 bool nextArg(int argc, char** argv, int& idx, std::string& out) {
@@ -459,7 +463,14 @@ int runVideo(const CliOptions& opts) {
         cv::putText(vis, hud.str(), cv::Point(12, 24),
                     cv::FONT_HERSHEY_SIMPLEX, 0.65, cv::Scalar(248, 250, 252), 2, cv::LINE_AA);
 
-        if (!opts.saveVisPath.empty() && !savedSnapshot && !active.empty()) {
+        bool hasStrongTrack = false;
+        for (const auto& track : active) {
+            if (track.confirmed && track.hitCount >= 6 && track.missingFrames == 0) {
+                hasStrongTrack = true;
+                break;
+            }
+        }
+        if (!opts.saveVisPath.empty() && !savedSnapshot && hasStrongTrack) {
             const fs::path visPath(opts.saveVisPath);
             if (visPath.has_parent_path()) {
                 fs::create_directories(visPath.parent_path());

@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <cctype>
+#include <cstdint>
 #include <opencv2/imgproc.hpp>
 #include <tesseract/baseapi.h>
 
@@ -94,23 +95,51 @@ std::string PlateOcr::normalizePlateText(const std::string& utf8Text) {
     cleaned.reserve(utf8Text.size());
 
     bool lastWasSpace = true;
-    for (unsigned char ch : utf8Text) {
-        if (ch < 0x80) {
-            // Keep ASCII letters, digits, hyphens, and collapse whitespace.
-            if (std::isalnum(ch) || ch == '-') {
-                cleaned.push_back(static_cast<char>(std::toupper(ch)));
+    const size_t n = utf8Text.size();
+    for (size_t i = 0; i < n;) {
+        const unsigned char b0 = static_cast<unsigned char>(utf8Text[i]);
+        if (b0 < 0x80) {
+            // Keep ASCII uppercase letters, digits, and collapse whitespace.
+            if (std::isalnum(b0)) {
+                cleaned.push_back(static_cast<char>(std::toupper(b0)));
                 lastWasSpace = false;
-            } else if (ch == ' ' || ch == '\t' || ch == '\n' || ch == '\r') {
+            } else if (b0 == ' ' || b0 == '\t' || b0 == '\n' || b0 == '\r' || b0 == '-') {
                 if (!lastWasSpace) {
                     cleaned.push_back(' ');
                     lastWasSpace = true;
                 }
             }
-        } else {
-            // Preserve UTF-8 multibyte sequences (Thai script).
-            cleaned.push_back(static_cast<char>(ch));
-            lastWasSpace = false;
+            ++i;
+            continue;
         }
+
+        // Decode UTF-8 sequence length and keep only Thai script (U+0E00..U+0E7F).
+        size_t seqLen = 1;
+        uint32_t codepoint = 0;
+        if ((b0 & 0xE0) == 0xC0 && i + 1 < n) {
+            seqLen = 2;
+            codepoint = ((b0 & 0x1F) << 6) |
+                        (static_cast<unsigned char>(utf8Text[i + 1]) & 0x3F);
+        } else if ((b0 & 0xF0) == 0xE0 && i + 2 < n) {
+            seqLen = 3;
+            codepoint = ((b0 & 0x0F) << 12) |
+                        ((static_cast<unsigned char>(utf8Text[i + 1]) & 0x3F) << 6) |
+                        (static_cast<unsigned char>(utf8Text[i + 2]) & 0x3F);
+        } else if ((b0 & 0xF8) == 0xF0 && i + 3 < n) {
+            seqLen = 4;
+            codepoint = 0x10000;
+        }
+
+        if (codepoint >= 0x0E00 && codepoint <= 0x0E7F) {
+            for (size_t k = 0; k < seqLen; ++k) {
+                cleaned.push_back(utf8Text[i + k]);
+            }
+            lastWasSpace = false;
+        } else if (!lastWasSpace) {
+            cleaned.push_back(' ');
+            lastWasSpace = true;
+        }
+        i += seqLen;
     }
 
     while (!cleaned.empty() && cleaned.back() == ' ') {
